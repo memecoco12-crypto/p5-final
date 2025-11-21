@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <title>p5.js 과제 모음 - Haneul</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      margin: 0;
+      padding: 24px;
+      background: #f7f4ff;
+      display: flex;
+      justify-content: center;
+    }
+    .wrap {
+      max-width: 1100px;
+      width: 100%;
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 24px 28px 32px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+    }
+    h1 {
+      text-align: center;
+      margin-top: 0;
+      margin-bottom: 8px;
+      font-size: 26px;
+    }
+    .sub {
+      text-align: center;
+      font-size: 13px;
+      color: #666;
+      margin-bottom: 24px;
+    }
+    .row-title {
+      font-size: 15px;
+      font-weight: 600;
+      color: #555;
+      margin: 20px 0 6px;
+    }
+    .row {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+    .card {
+      flex: 1 1 0;
+      min-width: 280px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .card-label {
+      font-size: 14px;
+      font-weight: 600;
+      color: #444;
+    }
+    iframe {
+      width: 100%;
+      height: 420px;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      background: #fafafa;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>p5.js 과제 모음</h1>
+    <div class="sub">1 & 4 / 2 & 3 순서로 작품을 배치했습니다.</div>
+
+    <!-- Row 1: 과제 1 & 4 -->
+    <div class="row-title">Row 1 : Assignment 1 &amp; 4</div>
+    <div class="row">
+      <div class="card">
+        <div class="card-label">Assignment 1 – 정적 루피 캐릭터</div>
+        <iframe src="p1/index.html"></iframe>
+      </div>
+      <div class="card">
+        <div class="card-label">Assignment 4 – 애니메이션 루피</div>
+        <iframe src="p4/index.html"></iframe>
+      </div>
+    </div>
+
+    <!-- Row 2: 과제 2 & 3 -->
+    <div class="row-title">Row 2 : Assignment 2 &amp; 3</div>
+    <div class="row">
+      <div class="card">
+        <div class="card-label">Assignment 2 – 정적 초상화</div>
+        <iframe src="p2/index.html"></iframe>
+      </div>
+      <div class="card">
+        <div class="card-label">Assignment 3 – 자동 윙크 캐릭터</div>
+        <iframe src="p3/index.html"></iframe>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
